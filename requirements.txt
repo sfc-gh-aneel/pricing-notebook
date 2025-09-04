@@ -1,0 +1,51 @@
+# Snowflake Pricing Estimation Framework - Dependencies
+# =======================================================
+
+# Core Data Science Libraries
+pandas>=1.5.0
+numpy>=1.24.0
+
+# Snowflake Connectivity
+snowflake-connector-python>=3.0.0
+
+# Visualization and UI
+plotly>=5.15.0
+streamlit>=1.28.0
+
+# PDF Processing for Data Refresh
+PyMuPDF>=1.23.0  # For PDF parsing
+requests>=2.31.0
+
+# Excel Export
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# Utility Libraries
+python-dateutil>=2.8.0
+pytz>=2023.3
+
+# Optional: Enhanced PDF Processing
+# pdfplumber>=0.9.0  # Alternative PDF processing
+# tabula-py>=2.8.0   # For table extraction from PDFs
+
+# Optional: Database Utilities
+# sqlalchemy>=2.0.0  # For advanced database operations
+# psycopg2-binary>=2.9.0  # PostgreSQL connector (if needed)
+
+# Development and Testing (Optional)
+# pytest>=7.4.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.5.0
+
+# Data Validation (Optional)
+# great-expectations>=0.17.0  # For data quality validation
+# pandera>=0.17.0  # DataFrame validation
+
+# Advanced Analytics (Optional)
+# scikit-learn>=1.3.0  # For cost prediction models
+# scipy>=1.11.0  # Scientific computing
+
+# Logging and Monitoring (Optional)
+# structlog>=23.0.0  # Structured logging
+# sentry-sdk>=1.32.0  # Error monitoring
